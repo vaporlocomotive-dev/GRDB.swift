@@ -57,7 +57,7 @@ GRDB builds SQLite with [groue/SQLiteLib](https://github.com/groue/SQLiteLib), w
 
         ```sh
         # License: MIT License
-        # https://github.com/swiftlyfalling/SQLiteLib/blob/master/LICENSE
+        # https://github.com/groue/SQLiteLib/blob/master/LICENSE
         #
         #######################################################
         #                   PROJECT PATHS
